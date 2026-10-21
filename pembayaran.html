@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Ringkasan pemesanan dan metode pembayaran." name="description"/>
+  <title>
+   Pembayaran &mdash; SportaSpace
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="container nav-wrap">
+    <a aria-label="SportaSpace Beranda" class="brand" href="index.html">
+     <span class="brand-mark">
+      S
+     </span>
+     <span>
+      Sporta
+      <span class="brand-light">
+       Space
+      </span>
+     </span>
+    </a>
+    <nav aria-label="Navigasi utama" class="main-nav">
+     <a href="index.html">
+      Beranda
+     </a>
+     <a href="katalog.html">
+      Katalog
+     </a>
+     <a class="active" href="detail.html">
+      Pemesanan
+     </a>
+    </nav>
+    <a class="btn btn-primary nav-auth" href="masuk.html">
+     Daftar / Masuk
+    </a>
+   </div>
+  </header>
+  <main>
+   <section class="page-content" id="view-payment">
+    <div class="container payment-container">
+     <p class="breadcrumb">
+      <a class="text-link" href="detail.html">
+       &larr; Kembali ke Pemesanan
+      </a>
+     </p>
+     <div class="payment-heading">
+      <div>
+       <span class="eyebrow">
+        TINGGAL SELANGKAH LAGI
+       </span>
+       <h1>
+        Pemesanan Lapangan
+       </h1>
+       <p>
+        Selesaikan langkah pembayaran untuk mengamankan slot Anda.
+       </p>
+      </div>
+      <div class="steps">
+       <span class="step done">
+        1
+        <small>
+         Konfirmasi
+        </small>
+       </span>
+       <i>
+       </i>
+       <span class="step current">
+        2
+        <small>
+         Pembayaran
+        </small>
+       </span>
+       <i>
+       </i>
+       <span class="step">
+        3
+        <small>
+         Selesai
+        </small>
+       </span>
+      </div>
+     </div>
+     <div class="payment-layout">
+      <div class="payment-main">
+       <div class="panel">
+        <h2>
+         Detail Lapangan &amp; Jadwal
+        </h2>
+        <div class="payment-court">
+         <div class="payment-court-img" style="background-image:url('https://images.unsplash.com/photo-1574629810360-7efbeste4a6a?auto=format&amp;fit=crop&amp;w=500&amp;q=80')">
+         </div>
+         <div>
+          <span class="sport-pill">
+           FUTSAL
+          </span>
+          <h3>
+           Lapangan Futsal Permata
+          </h3>
+          <p>
+           Kebayoran Baru, Jakarta Selatan
+          </p>
+         </div>
+        </div>
+        <div class="payment-facts">
+         <div>
+          <span>
+           Tanggal
+          </span>
+          <strong>
+           Sabtu, 17 Oktober 2026
+          </strong>
+         </div>
+         <div>
+          <span>
+           Waktu
+          </span>
+          <strong>
+           16:00 - 17:00 WIB
+          </strong>
+         </div>
+         <div>
+          <span>
+           Durasi
+          </span>
+          <strong>
+           1 Jam
+          </strong>
+         </div>
+        </div>
+       </div>
+       <div class="panel">
+        <h2>
+         Pilih Metode Pembayaran
+        </h2>
+        <label class="payment-option">
+         <input checked="" name="paymentMethod" type="radio" value="bank"/>
+         <span class="method-icon">
+          ▤
+         </span>
+         <span>
+          <strong>
+           Transfer Bank / Virtual Account
+          </strong>
+          <small>
+           BCA, BNI, BRI, Mandiri
+          </small>
+         </span>
+         <span class="radio-dot">
+         </span>
+        </label>
+        <label class="payment-option">
+         <input name="paymentMethod" type="radio" value="ewallet"/>
+         <span class="method-icon">
+          ▣
+         </span>
+         <span>
+          <strong>
+           E-Wallet
+          </strong>
+          <small>
+           GoPay, OVO, ShopeePay
+          </small>
+         </span>
+         <span class="radio-dot">
+         </span>
+        </label>
+        <label class="payment-option">
+         <input name="paymentMethod" type="radio" value="card"/>
+         <span class="method-icon">
+          &rect;
+         </span>
+         <span>
+          <strong>
+           Kartu Kredit / Debit Online
+          </strong>
+          <small>
+           Transaksi kartu secara online
+          </small>
+         </span>
+         <span class="radio-dot">
+         </span>
+        </label>
+       </div>
+      </div>
+      <aside class="panel order-panel">
+       <h2>
+        Rincian Pesanan
+       </h2>
+       <div>
+        <span>
+         Sewa Lapangan (1 Jam)
+        </span>
+        <strong>
+         Rp 150.000
+        </strong>
+       </div>
+       <div>
+        <span>
+         Biaya Layanan Admin
+        </span>
+        <strong>
+         Rp 5.000
+        </strong>
+       </div>
+       <div class="price-total">
+        <span>
+         Total Pembayaran
+        </span>
+        <strong>
+         Rp 155.000
+        </strong>
+       </div>
+       <button class="btn btn-primary btn-block" id="btn-pay-now" type="button">
+        Bayar Sekarang
+        <span>
+         &rarr;
+        </span>
+       </button>
+       <div class="filter-note" id="payment-note">
+        Pembayaran belum diproses.
+       </div>
+       <p class="secure-note">
+        🔒 Tidak ada uang sungguhan yang diproses pada prototype ini.
+       </p>
+      </aside>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-top">
+    <div class="footer-about">
+     <a class="brand brand-footer" href="index.html">
+      <span class="brand-mark">
+       S
+      </span>
+      <span>
+       Sporta
+       <span class="brand-light">
+        Space
+       </span>
+      </span>
+     </a>
+     <p>
+      Platform untuk memesan dan menyewa berbagai macam lapangan olahraga berkualitas secara praktis.
+     </p>
+    </div>
+    <div class="footer-column">
+     <h4>
+      Olahraga
+     </h4>
+     <a href="katalog.html">
+      Futsal
+     </a>
+     <a href="katalog.html">
+      Badminton
+     </a>
+     <a href="katalog.html">
+      Basket
+     </a>
+     <a href="katalog.html">
+      Tenis Lapangan
+     </a>
+    </div>
+    <div class="footer-column">
+     <h4>
+      Tentang Kami
+     </h4>
+     <a href="index.html">
+      Kemitraan
+     </a>
+     <a href="index.html">
+      Karir
+     </a>
+     <a href="index.html">
+      Hubungi Kami
+     </a>
+     <a href="admin.html">
+      Dashboard Admin &nearrow;
+     </a>
+    </div>
+   </div>
+   <div class="container footer-bottom">
+    <span>
+     &copy; 2026 SportaSpace. Hak Cipta Dilindungi.
+    </span>
+    <div>
+     <a href="index.html">
+      Syarat &amp; Ketentuan
+     </a>
+     <a href="index.html">
+      Kebijakan Privasi
+     </a>
+    </div>
+   </div>
+  </footer>
+  <script src="script.js"></script>
+ </body>
+</html>
